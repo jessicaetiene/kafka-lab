@@ -1,45 +1,82 @@
-## Laboratório Kafka
+# 📡 Kafka Studies
 
-Test e estudos realizados para treinar e aprender sobre Kafka
+Este repositório reúne meus estudos sobre **Apache Kafka** e seu ecossistema.  
+A ideia é construir uma base sólida sobre conceitos de sistemas distribuídos, mensageria e streaming de dados.
 
-### O que é Kafka?
+---
 
-O Apache Kafka é uma plataforma de streaming de eventos distribuída, de código aberto e altamente escalável. Originalmente desenvolvido pelo LinkedIn e posteriormente doado para a Apache Software Foundation, ele foi projetado para lidar com altos volumes de dados em tempo real.
+## 🎯 Objetivo
 
-Em termos simples, o Kafka atua como uma "espinha dorsal" (ou backbone) de dados, permitindo que diferentes sistemas publiquem, armazenem, processem e assinem fluxos de dados de forma assíncrona e tolerante a falhas.
+Organizar aprendizados práticos e teóricos sobre Kafka, explorando:
 
-### Principais Conceitos
+- Conceitos fundamentais de mensageria
+- Arquitetura do Kafka
+- Produção e consumo de eventos
+- Consumer groups e offsets
+- Semânticas de entrega (at-most-once, at-least-once, exactly-once)
+- Schema Registry e contratos de dados
+- Testes locais com Docker
 
-Para compreender o funcionamento do Kafka, é importante conhecer sua arquitetura e seus componentes fundamentais:
+---
 
-**Evento (Record / Message)**: O registro de um fato ocorrido no sistema (por exemplo, "Usuário fez login" ou "Preço da criptomoeda atualizado").
+## 📚 Conteúdo dos estudos
 
-**Tópico (Topic):** Uma categoria ou nome de feed para o qual os registros são publicados. Funciona de forma análoga a uma tabela em um banco de dados ou a uma pasta em um sistema de arquivos.
+Aqui você pode navegar pelos materiais organizados neste repositório:
 
-**Partição (Partition):** Os tópicos são divididos em partições, que ficam armazenadas nos servidores. As partições permitem a escalabilidade horizontal, pois podem ser distribuídas entre múltiplos nós.
+### 🧠 Conceitos
+- [Visão Geral](./docs/0-Visao-geral.md)
+- [Tópicos](./docs/1-Topico.md)
+- [Partições](./docs/2-Particao.md)
 
-**Produtores (Producers):** Aplicações ou serviços que enviam (publicam) eventos para os tópicos do Kafka.
+### 🧪 Prática
+- [Setup com Docker](./docs/3-Setup-com-docker.md)
+- [Roteiro - Produzindo e Consumindo Eventos](./docs/4-Roteiro-pratico.md)
 
-**Consumidores (Consumers):** Aplicações ou serviços que leem os eventos dos tópicos, podendo se organizar em grupos (Consumer Groups) para dividir o volume de processamento.
+### 📦 Schema Registry
+- [Introdução ao Schema Registry](./docs/schema-registry.md)
+- [Evolução de Schema](./docs/schema-evolution.md)
 
-**Brokers:** Servidores que compõem o cluster do Kafka. Eles armazenam os dados, recebem as escritas e atendem às leituras.
+### 🔍 Estudos Avançados
+- [Particionamento e Escalabilidade](./docs/partitioning.md)
+- [Tolerância a Falhas](./docs/fault-tolerance.md)
 
-![alt text](/images/visao-geral-kafka.png)
+---
 
-### Por que utilizar o Kafka?
-**Desacoplamento:** Permite que sistemas se comuniquem sem saber quem está do outro lado, facilitando a alteração ou a substituição de serviços independentemente.
+## 🚀 Ambiente de estudos
 
-**Alta Performance (Throughput):** Projetado para processar milhões de mensagens por segundo com latência extremamente baixa.
+Para simular um ambiente real, utilizo:
 
-**Tolerância a Falhas e Persistência:** As mensagens são gravadas em disco, o que significa que podem ser retidas pelo tempo necessário e não se perdem em caso de falhas.
+- Cluster Kafka com múltiplos brokers
+- Schema Registry para validação de schemas
+- Interface gráfica para visualização dos dados
 
-**Escalabilidade:** É possível adicionar novos nós ao cluster sem tempo de inatividade.
+Tudo rodando localmente via Docker.
 
-### Casos de Uso Comuns
-Arquitetura Orientada a Eventos: Comunicação ágil e assíncrona entre microsserviços.
+---
 
-**Processamento de Streams:** Integração com motores de processamento (como Apache Flink ou Spark Streaming) para análise de dados em tempo real.
+## 🧠 Por que Kafka?
 
-**Centralização de Logs:** Coleta de logs de diferentes servidores e aplicações para um armazenamento central.
+Kafka é amplamente utilizado em sistemas modernos para:
 
-**Event Sourcing:** Armazenamento de todas as alterações de estado como uma sequência de eventos.
+- Comunicação assíncrona entre serviços
+- Processamento de eventos em tempo real
+- Integração entre sistemas distribuídos
+- Construção de pipelines de dados
+
+---
+
+## 📈 Evolução dos estudos
+
+Este repositório está em constante evolução conforme avanço nos estudos e exploro novos conceitos.
+
+---
+
+## 👩‍💻 Sobre
+
+Sou engenheira de software com foco em backend e dados, e este repositório faz parte do meu processo contínuo de aprendizado e evolução técnica.
+
+---
+
+## ⭐ Contribuição
+
+Este é um repositório de estudos, mas feedbacks e sugestões são sempre bem-vindos!
